@@ -3,1475 +3,234 @@
     "provider": "Knesset OData v4",
     "entity": "KNS_Bill",
     "queryUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill?$format=json&$filter=KnessetNum%20eq%2025&$orderby=LastUpdatedDate%20desc&$top=200",
-    "fetchedAt": "2026-09-02T19:28:35.869Z",
+    "fetchedAt": "2026-12-05T14:07:06.832Z",
     "count": 100
   },
   "records": [
     {
-      "id": "bill-2230015",
-      "billId": 2230015,
-      "name": "חוק משפחות חיילים שנספו במערכה (תגמולים ושיקום) (תיקון מס' 47), התשפ\"ו-2026",
+      "id": "bill-2209033",
+      "billId": 2209033,
+      "name": "הצעת חוק לתיקון פקודת המשטרה (פתיחה בחקירה פלילית), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209033)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2221806",
+      "billId": 2221806,
+      "name": "הצעת חוק יישום הסכם הביניים בדבר הגדה המערבית ורצועת עזה (הגבלת פעילות) (תיקון מס' 4) (איסור פעילות בתחומי מדינת ישראל, אכיפה ועונשין), התשפ\"ה–2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 141,
+      "number": 1148,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221806)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198458",
+      "billId": 2198458,
+      "name": "חוק שוויון ההזדמנויות בעבודה (תיקון מס' 27), התשפ\"ה–2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1049,
+      "publicationDate": "2024-12-01T00:00:00",
+      "summary": "חוק זה מאריך  לחמש שנים את תקופת ההתיישנות בתביעה אזרחית על הפרת הוראות חוק שוויון ההזדמנויות בעבודה, התשמ\"ח–1988, או הוראות פרק ד' שבחוק שוויון זכויות לאנשים עם מוגבלות, התשנ\"ח–1988, (שעמדה קודם לכן על שלוש שנים). אולם, אם התביעה כאמור היא של דורש עבודה, תקופת ההתיישנות לעניינו תישאר שלוש שנים. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198458)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2230613",
+      "billId": 2230613,
+      "name": "הצעת חוק איסור צריכת זנות, התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2230613)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2225107",
+      "billId": 2225107,
+      "name": "הצעת חוק סדר הדין הפלילי (תיקון - הגבלת משך זמן החקירה המשטרתית וטיפול התביעה בתיק החקירה עד להגשת כתב אישום), התשפ\"ה-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2225107)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2229802",
+      "billId": 2229802,
+      "name": "הצעת חוק עצמאות היועץ המשפטי של משרד ממשלתי, מעמדו וסמכויותיו, התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2229802)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2226845",
+      "billId": 2226845,
+      "name": "הצעת חוק פיצול תפקיד היועץ המשפטי לממשלה, התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2226845)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2201437",
+      "billId": 2201437,
+      "name": "הצעת חוק הקפאת כספים ששילמה הרשות הפלסטינית בזיקה לטרור מהכספים המועברים אליה מממשלת ישראל (תיקון - חילוט הכספים וניהולם), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2201437)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2213122",
+      "billId": 2213122,
+      "name": "הצעת חוק הפיקוח על מעונות יום לפעוטות (תיקון - חובת מרחב מוגן כתנאי לרישיון), התשפ\"ד-2024 ",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213122)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2212125",
+      "billId": 2212125,
+      "name": "חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנות התקציב 2023 ו-2024) (תיקון), התשפ\"ד-2024",
       "knesset": 25,
       "type": "ממשלתית",
       "statusId": 118,
-      "number": 1852,
-      "publicationDate": "2026-01-28T14:54:00",
-      "summary": "חוק זה מתקן את חוק משפחות חיילים שנספו במערכה (תגמולים ושיקום), התש\"י-1959 וקובע הסדרים חדשים והוראות לעניין המעטפת, ההטבות והזכויות שניתנות למשפחות השכולות של חללי צה\"ל, כוחות הביטחון ונפגעי פעולות איבה.\nהחוק קובע הוראות שונות ובהן - העלאת \"גיל היתמות\" מ-21 ל-30, מתן תגמול חודשי ליתום מגיל 21 ועד גיל 40, ומענק חד-פעמי של 50,000 ש\"ח ליתומים מעל גיל 30.\nבנוסף, הוגדל משמעותית סכום מענק הדיור והנישואין לו זכאים יתומים לכ-300,000 ש\"ח, הורחב סל הסיוע הרגשי והטיפולים שניתנים במסגרתו, הורחבו המענקים והסיוע בתחום החינוך והלימודים, ונקבע סיוע מיוחד למי שהוכר כ\"יתום עצמאי\" לפני גיל 18. עוד נקבע כי ליתום עד גיל 30 שאינו משתכר, יינתן סל שיקום תעסוקתי הכולל תגמול והכשרה מקצועית.\nבנוסף נקבע שיתום שהתייתם, בכל גיל, משני הוריו, כשאחד מהם הוא חלל צה\"ל או נרצח בפעולת איבה, יהיה זכאי לתגמול במשך כ13 שנים או עד גיל 50, לפי המוקדם.\nהחוק כולל גם שינויים ותיקונים ביחס לאלמנות ובהם - תגמול חודשי נוסף בגובה השכר הממוצע במשק בשנה הראשונה לשכול, הגדלת הסיוע החודשי והתגמול לאלמנות עם ילדים עד גיל 6, ושיפור במענקי רכב ודיור. להורה שכול ואלמנה נקבע מענק מיוחד למקרי מצוקה וקשיים כלכליים.\nהחוק מעניק גם תגמול חודשי למשפחות המלוות יתומים שהתייתמו משני הוריהם עד גיל 25, לאפוטרופוס ליתום שטרם מלאו לו 6 שנים, וכן סיוע להורים שכולים לילדים קטנים.\n",
+      "number": 1685,
+      "publicationDate": "2024-02-28T00:00:00",
+      "summary": "במסגרת חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנות התקציב 2023 ו-2024), התשפ\"ג–2023 , בוצעו מספר תיקונים בחוק הבנקאות (שירות ללקוח), התשמ\"א-1981, שעסקו בהגברת השקיפות ללקוחות הבנקים. אחד מהתיקונים כאמור היה תיקון סעיף 5א לחוק הבנקאות, בו נקבע כי בתחילת כל חודש קלנדרי ישלחו הבנקים לכל לקוחותיהם, באמצעי המאפשר תקשורת מיידית ונגישה, ככל האפשר, הודעה שבה יפרטו את הסכומים הכוללים של העמלות ושל הריביות שגבה הבנק מהלקוח בחודש שקדם למועד שליחת ההודעה. עוד נקבע כי מועד תחילתו של התיקון לעניין עמלות יהיה ב-1 בינואר 2024, ולעניין ריביות וכן עמלות וריביות שנגבו בעבור הלוואה לדיור, ב-2 ביוני 2024. \nנוכח מלחמת \"חרבות ברזל\" שפרצה ב-7 באוקטובר 2023, הוכרז מצב מיוחד בעורף שהוחל על כל שטחי המדינה והחל גיוס מילואים נרחב. עובדים רבים בכל מערכות המשק לרבות המערכת הבנקאית גויסו, ועיקר המשאבים הופנו לטיפול בנפגעים ובמקרים הדחופים. המציאות החדשה השפיעה על היערכותם של הבנקים ליישום הוראות התיקון במועד שנקבע.  \nהחוק נועד לאפשר לבנקים ארכה להיערכות ליישום משלוח ההודעות ללקוחותיהם. בהתאם לכך, החוק דוחה בחודשיים, עד ליום ה-1 במרץ 2024, את מועד תחילתה של ההוראה המחייבת תאגיד בנקאי לשלוח ללקוחותיו, בתחילת כל חודש קלנדרי, הודעה לעניין עמלות כאמור. כמו כן, החוק חל רטרואקטיבית מה-1 בינואר 2024 שהוא מועד תחילתה המקורי של ההוראה כאמור.\n",
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2230015)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2212125)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2239944",
-      "billId": 2239944,
-      "name": "הצעת חוק יום לציון מורשת יהדות הודו, התשפ\"ו-2026",
+      "id": "bill-2233694",
+      "billId": 2233694,
+      "name": "חוק התוכנית לסיוע כלכלי (הוראת שעה - חרבות ברזל), התשפ\"ה-2025",
       "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2239944)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2239606",
-      "billId": 2239606,
-      "name": "הצעת חוק העמותות (תיקון - הסדרת מעמדן של אגודות עותמאניות כעמותות רשומות),  התשפ\"ו-2026",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2239606)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2237968",
-      "billId": 2237968,
-      "name": "הצעת חוק שירות מידע פיננסי (תיקון - פטור וגישה למידע לסוכני ביטוח), התשפ״ו-2026",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2237968)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2237967",
-      "billId": 2237967,
-      "name": "הצעת חוק החלת הריבונות הישראלית על מתחם מערת המכפלה, התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2237967)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2237670",
-      "billId": 2237670,
-      "name": "הצעת חוק לתיקון פקודת התעבורה (שינוי שיטת החישוב של דמי חניה בחניון), התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2237670)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2236326",
-      "billId": 2236326,
-      "name": "הצעת חוק יום לציון עליית יהודי צפון אפריקה לישראל במאה ה-19 (עליית הת\"ר), התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2236326)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2235668",
-      "billId": 2235668,
-      "name": "הצעת חוק התקשורת (שידורים), התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2235668)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2235231",
-      "billId": 2235231,
-      "name": "הצעת חוק רשות ההסברה הלאומית, התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2235231)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2235128",
-      "billId": 2235128,
-      "name": "הצעת חוק תכנון משק החלב (תיקון - ביטול החוק), התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2235128)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2234519",
-      "billId": 2234519,
-      "name": "הצעת חוק רישוי שירותים ומקצועות בענף הרכב (תיקון - הסרת מגבלות והרחבת אפשרות יבוא כלי רכב), התשפ\"ו-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2234519)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2229307",
-      "billId": 2229307,
-      "name": "הצעת חוק הסדרת השימוש בקנאביס למטרות רפואיות, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2229307)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2229202",
-      "billId": 2229202,
-      "name": "הצעת חוק לתיקון פקודת התעבורה (ביטול חובת קביעת אזורי חניה), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2229202)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2229200",
-      "billId": 2229200,
-      "name": "הצעת חוק הגנת הצרכן (תיקון - שינוי יעד של משלוח טובין), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2229200)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2229093",
-      "billId": 2229093,
-      "name": "הצעת חוק איסור הפליית משרתים בשירות הביטחוני, הלאומי והאזרחי, התשפ\"ה-2025 ",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2229093)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2228967",
-      "billId": 2228967,
-      "name": "הצעת חוק-יסוד: הממשלה (תיקון - הגבלת מספר שרים וסגני שרים)",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2228967)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2228309",
-      "billId": 2228309,
-      "name": "הצעת חוק יום הרבי מלובביץ' (ציון פועלו), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2228309)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227880",
-      "billId": 2227880,
-      "name": "הצעת חוק לביטול ההפליה ברכישת מקרקעין ביהודה והשומרון, התשפ\"ה- 2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227880)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227747",
-      "billId": 2227747,
-      "name": "הצעת חוק לעידוד השקעות הון (תיקון - מרכזים לוגיסטיים), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227747)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227745",
-      "billId": 2227745,
-      "name": "הצעת חוק הגנה על ריבונות ישראלית והגבלת שיתוף פעולה עם בית הדין הפלילי הבין-לאומי, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227745)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227743",
-      "billId": 2227743,
-      "name": "הצעת חוק עידוד שירות צבאי, לאומי או לאומי-אזרחי במוסדות להשכלה גבוהה, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227743)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227717",
-      "billId": 2227717,
-      "name": "הצעת חוק-יסוד: הצבא (תיקון - שמירה על אורח חיים דתי)",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227717)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227716",
-      "billId": 2227716,
-      "name": "הצעת חוק הפיקוח הפרלמנטרי, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227716)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227715",
-      "billId": 2227715,
-      "name": "הצעת חוק איסור לשון הרע (תיקון - פיצוי בגין האשמות שווא בדבר פשעי מלחמה), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227715)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227714",
-      "billId": 2227714,
-      "name": "הצעת חוק גירוש מיידי של מסתננים התומכים במשטר מדינתם, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227714)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2227707",
-      "billId": 2227707,
-      "name": "הצעת חוק גירוש מסתננים תומכי המשטר במדינת אריתריאה ומסתננים שביצעו עבירות במדינת ישראל, התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227707)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2225110",
-      "billId": 2225110,
-      "name": "הצעת חוק אסדרת שוק הקנאביס לצריכה עצמית, התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2225110)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2224247",
-      "billId": 2224247,
-      "name": "הצעת חוק-יסוד: השפיטה (תיקון - שלילת זכות עמידה למתגמל טרור)",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2224247)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2223879",
-      "billId": 2223879,
-      "name": "הצעת חוק שירות המדינה (מינויים) (תיקון - מניעת העסקת קרובי משפחה בשירות הציבורי), התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2223879)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2223868",
-      "billId": 2223868,
-      "name": "הצעת חוק התקשורת (בזק ושידורים) (תיקון - הרשות והמועצה לתקשורת משודרת), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2223868)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2222862",
-      "billId": 2222862,
-      "name": "הצעת חוק לידה שקטה (תיקוני חקיקה), התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2222862)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2222700",
-      "billId": 2222700,
-      "name": "הצעת חוק העברת אמצעי לחימה רוסיים שנתפסו בלבנון וברשות הפלסטינית לטובת חימוש אוקראינה, התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2222700)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2222199",
-      "billId": 2222199,
-      "name": "הצעת חוק כלי הירייה (תיקון - חימוש אזרחים בנשק ארוך בשעת חירום), התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2222199)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2222198",
-      "billId": 2222198,
-      "name": "הצעת חוק חימוש כל אדם מכוחות הביטחון המוצב בקו עימות או סמוך אליו, התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2222198)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2221935",
-      "billId": 2221935,
-      "name": "הצעת חוק הסדרת העיסוק בייעוץ השקעות, בשיווק השקעות ובניהול תיקי השקעות (תיקון - לקוח כשיר), התשפ\"ה-2025",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221935)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2221934",
-      "billId": 2221934,
-      "name": "הצעת חוק מסירת מידע לחברי הכנסת ולוועדות הכנסת (תיקוני חקיקה), התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221934)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2221933",
-      "billId": 2221933,
-      "name": "הצעת חוק הפיקוח על שירותים פיננסיים (ביטוח) (תיקון - חברות זרות), התשפ\"ה-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221933)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2221210",
-      "billId": 2221210,
-      "name": "הצעת חוק תשלומי פיצוי על כניסת מוצרים שאינם סיוע הומניטרי, התשפ\"ה-2024 ",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221210)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2220609",
-      "billId": 2220609,
-      "name": "הצעת חוק מניעת ייצוג משפטי של מדינת ישראל ממחבלים זרים (תיקוני חקיקה), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2220609)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2220142",
-      "billId": 2220142,
-      "name": "הצעת חוק המועצה לענף הלול (ייצור ושיווק) (תיקון - סימון ביצים), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2220142)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2218748",
-      "billId": 2218748,
-      "name": "הצעת חוק הרשויות המקומיות (מימון בחירות) (הוראת שעה) (הארכת מועד לבקשת קבלת מימון), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2218748)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2216448",
-      "billId": 2216448,
-      "name": "הצעת חוק לתיקון פקודת המשטרה (המחלקה לחקירת שוטרים), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2216448)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2215762",
-      "billId": 2215762,
-      "name": "הצעת חוק הגבלת אספקת שירותים ומוצרים לגורמי ביטחון, התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2215762)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2214691",
-      "billId": 2214691,
-      "name": "הצעת חוק להפסקת פעילות סוכנות הסעד והתעסוקה של האו\"ם לפליטי פלסטין במזרח הקרוב (אונר\"א), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2214691)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2213683",
-      "billId": 2213683,
-      "name": "הצעת חוק הממשלה (תיקון - ביצוע בדיקת פוליגרף לחברי ועדת השרים לענייני ביטחון לאומי), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213683)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2210349",
-      "billId": 2210349,
-      "name": "הצעת חוק התכנון והבנייה (תיקון - פיצול דירות) (הוראת שעה), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2210349)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2210334",
-      "billId": 2210334,
-      "name": "הצעת חוק לתיקון פקודת בריאות העם (פטור מבחינות לאחיות ממדינות חוץ), התשפ\"ד-2024",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2210334)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2210328",
-      "billId": 2210328,
-      "name": "הצעת חוק לתיקון פקודת מס הכנסה (הגדלת מספר התושבים ביישוב מוטב), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2210328)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209904",
-      "billId": 2209904,
-      "name": "הצעת חוק למניעת הוצאה של כספים מישראל על ידי מסתנן או נתין זר או עבורו, התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209904)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209879",
-      "billId": 2209879,
-      "name": "הצעת חוק העונשין (תיקון - העלבת חייל והפרעה לחייל במילוי תפקידו), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209879)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209878",
-      "billId": 2209878,
-      "name": "הצעת חוק לתיקון פקודת הסמים המסוכנים (שימוש עצמי בקנבוס), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209878)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209875",
-      "billId": 2209875,
-      "name": "הצעת חוק הביטוח הלאומי (תיקון - ביטול דרישה לחתימת הורים כתנאי למשיכת כספי החיסכון), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209875)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209874",
-      "billId": 2209874,
-      "name": "הצעת חוק השיפוט הצבאי (תיקון - הגבלה על פרסום של פרטי חייל, צילום פניו או כל פרט מזהה אחר בעת מילוי תפקידו), התשפ\"ד-2023 ",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209874)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209873",
-      "billId": 2209873,
-      "name": "הצעת חוק הביטוח הלאומי (תיקון - מסלול ברירת מחדל בהפקדות לחיסכון ארוך טווח לילד), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209873)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209872",
-      "billId": 2209872,
-      "name": "הצעת חוק בתי דין רבניים (קיום פסקי דין של גירושין) (תיקון - הגבלת שימוש בכרטיסי אשראי לסרבני גט), התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209872)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2209870",
-      "billId": 2209870,
-      "name": "הצעת חוק שוברים להשלמת לימודי בסיס בחינוך הבלתי פורמלי, התשפ\"ד-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209870)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2208173",
-      "billId": 2208173,
-      "name": "הצעת חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב) (תיקון - שיפוי רשויות מקומיות בגין הנחה כפויה בארנונה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2208173)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207354",
-      "billId": 2207354,
-      "name": "הצעת חוק הצבעה גלויה בכנסת (תיקוני חקיקה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207354)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207333",
-      "billId": 2207333,
-      "name": "הצעת חוק עיטור ההדר, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207333)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207261",
-      "billId": 2207261,
-      "name": "הצעת חוק לתיקון פקודת בתי הסוהר (שלילת זכויות יתר מאסיר ביטחוני המשתייך לארגון טרור), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207261)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207259",
-      "billId": 2207259,
-      "name": "הצעת חוק מאבק בארגוני פשיעה (תיקון - הרחבת הנסיבה המחמירה לזיקה לארגון פשיעה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207259)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207258",
-      "billId": 2207258,
-      "name": "הצעת חוק עובדים זרים (תיקון - הפחתת אגרה לעובדים בענף המלונאות), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207258)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207171",
-      "billId": 2207171,
-      "name": "הצעת חוק עובדים זרים (תיקון - אי־תחולת הסדר פנסיוני על עובד זר המועסק אצל יחיד בענף הסיעוד), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207171)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207164",
-      "billId": 2207164,
-      "name": "הצעת חוק ביטוח בריאות ממלכתי (תיקון - בחירה מבין נותני השירותים), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207164)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207163",
-      "billId": 2207163,
-      "name": "הצעת חוק הכניסה לישראל (תיקון - איסור כניסת פעילי טרור), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207163)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207162",
-      "billId": 2207162,
-      "name": "הצעת חוק ביטוח בריאות ממלכתי (תיקון - העברת תיק רפואי במעבר בין קופות חולים), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207162)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207161",
-      "billId": 2207161,
-      "name": "הצעת חוק התכנון והבנייה (תיקון - מכירה ישירה של תוצרת חקלאית), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207161)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207155",
-      "billId": 2207155,
-      "name": "הצעת חוק המאבק בטרור (תיקון - פיצוי עונשי לנפגעי עבירה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207155)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207153",
-      "billId": 2207153,
-      "name": "הצעת חוק תשלום קצבאות לחיילי מילואים ולבני משפחותיהם (תיקון - השוואת תנאי אלמנות חללי המילואים), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207153)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207151",
-      "billId": 2207151,
-      "name": "הצעת חוק הביטוח הלאומי (תיקון - דמי לידה לעצמאיות - מתן זכות לעבודה חלקית), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207151)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207147",
-      "billId": 2207147,
-      "name": "הצעת חוק להסדרת מקצוע עוזר רופא, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207147)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207140",
-      "billId": 2207140,
-      "name": "הצעת חוק העונשין (תיקון - הגנה על בסיסי צה\"ל, שטחי אש, תחנות משטרה ומתקנים ביטחוניים), התשפ\"ג-2023 ",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207140)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207050",
-      "billId": 2207050,
-      "name": "הצעת חוק יום הרבי מלובביץ' (ציון זכרו ופועלו), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207050)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207028",
-      "billId": 2207028,
-      "name": "הצעת חוק ייצוא קנאביס למטרות רפואיות, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207028)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207021",
-      "billId": 2207021,
-      "name": "הצעת חוק עובדים בתעשיית הקנאביס, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207021)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2207002",
-      "billId": 2207002,
-      "name": "הצעת חוק מחקר ופיתוח בקנאביס למטרות רפואיות, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207002)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206981",
-      "billId": 2206981,
-      "name": "הצעת חוק לתיקון פקודת ביטוח רכב מנועי (פוליסה לשני כלי רכב של נהג יחיד), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206981)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206979",
-      "billId": 2206979,
-      "name": "הצעת חוק התכנון והבנייה (תיקון - שימוש חורג בקרקע חקלאית), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206979)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206978",
-      "billId": 2206978,
-      "name": "הצעת חוק מימון טיפול בקנאביס רפואי לילדים חולי אפילפסיה, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206978)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206971",
-      "billId": 2206971,
-      "name": "הצעת חוק הפעלת מוקד טלפוני לטיפול בקנאביס רפואי, התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206971)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206968",
-      "billId": 2206968,
-      "name": "הצעת חוק המועצות האזוריות (בחירת ראש המועצה) (תיקון - הגשת רשימה על ידי סיעה או מפלגה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206968)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206966",
-      "billId": 2206966,
-      "name": "הצעת חוק התכנון והבנייה (תיקון - החלטה מקדמית לפי תוכנית החיזוק), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206966)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206962",
-      "billId": 2206962,
-      "name": "הצעת חוק עיקול ותפיסה מידתיים של נכסים המוחזקים בידי צד שלישי (תיקוני חקיקה), התשפ\"ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
-      "source": {
-        "provider": "Knesset OData v4",
-        "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206962)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
-      }
-    },
-    {
-      "id": "bill-2206960",
-      "billId": 2206960,
-      "name": "הצעת חוק מבקר המדינה (תיקון - הגנה על חושפי שחיתויות במשטרת ישראל), התשפ''ג-2023",
-      "knesset": 25,
-      "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1880,
+      "publicationDate": "2025-07-23T00:00:00",
+      "summary": "החוק דומה בעיקרו להסדר שנקבע בחוק התוכנית לסיוע כלכלי (הוראת שעה – חרבות ברזל), התשפ\"ד–2023, החוק קובע מנגנון פיצוי לעסקים ולעובדים שנפגעו ישירות או בעקיפין במהלך מבצע \"עם כלביא\". עסקים שמחזור עסקאותיהם ירד בשיעור של לפחות 25%, ואינם עולים על 400 מיליון ש\"ח בשנה, זכאים לפיצוי בגין הוצאות קבועות, לרבות שכר. הוחל מסלול לפיצוי בגין נזק עקיף בעקבות נזק ישיר לעסק, וכן פיצוי לבעלי דירות שנגרם להן נזק מלחמה והושכרו טרם הפגיעה. לעובדים – נקבעו הסדרים ייחודיים לדמי אבטלה, כולל לחל\"ת של 12 ימים, גם אם העובד עבד עד יומיים בתקופה זו, ובכלל זה קיצור תקופת האכשרה. בני 67 ומעלה זכאים למענק יומי של עד 134 ש\"ח. נשים מוגנות לפי חוק עבודת נשים לא ייפגעו בזכויותיהן בשל היעדרות הנובעת ממצב חירום או סגירת מסגרות לילדים. החוק כולל הסדרים גם עבור עצמאים, אנשים עם מוגבלות, חיילים משוחררים ומפונים שמיצו את זכאותם לדמי אבטלה.",
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206960)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2233694)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206955",
-      "billId": 2206955,
-      "name": "הצעת חוק חילוט תקבולי עבירה בפשיעה חקלאית, התשפ\"ג-2023",
+      "id": "bill-2225242",
+      "billId": 2225242,
+      "name": "חוק כלי הירייה (תיקון מס' 26), התשפ\"ה–2025",
       "knesset": 25,
       "type": "פרטית",
-      "statusId": 177,
-      "number": null,
-      "publicationDate": null,
-      "summary": null,
+      "statusId": 118,
+      "number": 1110,
+      "publicationDate": "2025-06-05T00:00:00",
+      "summary": "חוק כלי הירייה, התש\"ט–1949 קובע כי עובד סוציאלי המטפל באדם ונודע לו כי אותו אדם מחזיק בכלי ירייה, ולדעתו יש בכך משום סכנה לאותו אדם או לציבור, יודיע על כך למנהל משרד העבודה והרווחה, שיהיה רשאי להעביר את הידיעה, בין היתר, לפקיד הרישוי ולצבא הגנה לישראל. \nבמסגרת תיקון מס' 26, הורחבה הוראה זו, כך שהעובד הסוציאלי יוכל לדווח גם במקרים שבהם נודע לו כי האדם בו הוא מטפל הגיש בקשה לרישיון לכלי ירייה, וכן כאשר נודע לו כי בן משפחתו של המטופל, בעבר או בהווה, מחזיק בכלי ירייה או הגיש בקשה לרישיון לכלי ירייה, ובלבד שיש לדעתו סכנה לאותו אדם, לבן משפחתו או לציבור. בנוסף, הוסדר הליך העברת המידע בין משרד הרווחה והביטחון החברתי, שאליו יועבר הדיווח כאמור, לבין אגף רישוי כלי הירייה, וכן בין המשרד לבין גופים ביטחוניים המספקים כלי ירייה למשרתים בהם.\n",
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206955)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2225242)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206816",
-      "billId": 2206816,
-      "name": "הצעת חוק הגנת השכר (תיקון - פירוט עלות מעסיק), התשפ\"ג-2023",
+      "id": "bill-2233112",
+      "billId": 2233112,
+      "name": "הצעת חוק זכויות נפגעי עבירה (תיקון מס' 23) (שמירת ערכות ייעודיות ישנות במשטרת ישראל), התשפ\"ו–2026",
       "knesset": 25,
       "type": "פרטית",
-      "statusId": 177,
-      "number": null,
+      "statusId": 113,
+      "number": 1202,
       "publicationDate": null,
       "summary": null,
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206816)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2233112)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206808",
-      "billId": 2206808,
+      "id": "bill-2203944",
+      "billId": 2203944,
       "name": "הצעת חוק שיפוט בתי דין רבניים (נישואין וגירושין) (תיקון - הגבלת משך זמן ההליך), התשפ\"ג-2023",
       "knesset": 25,
       "type": "פרטית",
@@ -1482,14 +241,65 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206808)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2203944)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206674",
-      "billId": 2206674,
-      "name": "הצעת חוק הרשות לפיתוח הנגב (תיקון - שינוי הגדרת הנגב), התשפ\"ג-2023",
+      "id": "bill-2217571",
+      "billId": 2217571,
+      "name": "חוק הבנקאות (שירות ללקוח) (תיקון מס' 39), התשפ\"ה–2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1080,
+      "publicationDate": "2025-05-21T00:00:00",
+      "summary": "החוק מטיל חובה על תאגיד בנקאי למסור הודעה ללקוחותיו שהם יחידים על יתרת הזכות בחשבון העובר ושב שלהם, אם הצטברה בחשבון, במשך תקופה רצופה של רבעון קלנדרי לפחות, יתרת זכות בסכום העולה על 15,000 שקלים חדשים. בהודעה שתימסר ללקוח יכלול התאגיד הבנקאי הפניה למידע אודות חלופות השקעה אחרות שעשויות להשיא ללקוח תשואה גבוהה יותר לעומת הותרת הסכום ביתרת חשבון העובר ושב. לעניין סכום יתרת הזכות הנקוב בחוק כאמור, החוק מסמיך את שר האוצר, בהסכמת נגיד בנק ישראל ובאישור ועדת הכלכלה של הכנסת, לשנות בצו את הסכום האמור. החוק קובע כי הודעה על יתרת זכות כאמור תימסר ללקוח בתחילת כל רבעון, אך במשך תקופה של 18 חודשים מיום תחילתו של החוק,  ההודעה תימסר בתחילת כל חודש לגבי החודש הקודם. בתום תקופת הוראת השעה, נגיד בנק ישראל יהיה רשאי לקבוע, בצו, באישור ועדת הכלכלה של הכנסת, כי ההודעה כאמור תישלח בתדירות גבוהה יותר מאשר אחת לרבעון. בנוגע לאופן מסירת ההודעה ללקוח, נקבע כי ברירת המחדל היא מסירה בכתב באופן מיידי ונגיש (כמו למשל באמצעות מסרון), אלא אם כן הלקוח ביקש לקבל את ההודעות בדרך אחרת, וכן נקבע כי ההודעה תימסר ללקוח באופן שבו התאגיד הבנקאי שולח לו הודעות, כפי שהוסכם ביניהם. במקרים שבהם ידוע לתאגיד הבנקאי שהלקוח אינו יכול לקבל הודעה כתובה (כמו למשל לקוח שהוא בעל \"טלפון כשר\"), תימסר ללקוח הודעה קולית כחלופה להודעה הכתובה. עוד נקבע, כי המפקח על הבנקים בבנק ישראל רשאי לקבוע, במסגרת הוראות ניהול בנקאי תקין, הוראות לעניין ההודעה שתימסר ללקוח, אם ראה כי הדבר נדרש. בהוראות כאמור רשאי המפקח לקבוע הוראות לעניין חובת ההפניה למידע אודות חלופות השקעה, ובין היתר חובת הפניה להשקעה בגופים פיננסיים אחרים. לעניין אכיפת הוראות החוק, נקבע כי המפקח על הבנקים מוסמך להטיל עיצום כספי בסכום של 50,000 שקלים חדשים על תאגיד בנקאי שלא שלח ללקוחותיו הודעה כאמור על יתרת זכות בחשבונותיהם, או ששלח הודעה כאמור שלא בהתאם להוראות החוק. החוק ייכנס לתוקף ב-21.11.2025, כלומר בתום שישה חודשים מיום פרסומו ברשומות. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2217571)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2209493",
+      "billId": 2209493,
+      "name": "הצעת חוק הסדרת העיסוק בקרינה מייננת, התשפ\"ו-2025",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 130,
+      "number": 1654,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2209493)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198169",
+      "billId": 2198169,
+      "name": "הצעת חוק שיקים ללא כיסוי (תיקון - הקלות בהגבלת חשבון), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198169)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2197673",
+      "billId": 2197673,
+      "name": "הצעת חוק המועצה להשכלה גבוהה (תיקון - פטור משכר לימוד לסטודנטים מתחת לקו העוני), התשפ\"ג-2022",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1499,14 +309,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206674)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2197673)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206605",
-      "billId": 2206605,
-      "name": "הצעת חוק חג המימונה, התשפ\"ג-2023 ",
+      "id": "bill-2197660",
+      "billId": 2197660,
+      "name": "הצעת חוק מס ערך מוסף (תיקון - מס בשיעור אפס על ספרי לימוד), התשפ\"ג-2022",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1516,14 +326,133 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206605)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2197660)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2206554",
-      "billId": 2206554,
-      "name": "הצעת חוק להסדרת רעיית דבורים וייצור דבש, התשפ\"ג-2023",
+      "id": "bill-2216582",
+      "billId": 2216582,
+      "name": "חוק הכנסת (תיקון מס' 52), התשפ\"ד–2024",
+      "knesset": 25,
+      "type": "ועדה",
+      "statusId": 118,
+      "number": 1021,
+      "publicationDate": "2024-07-07T00:00:00",
+      "summary": "תיקון מס' 52 לחוק הכנסת מסדיר את הליך הערעור על החלטה של ועדת הכנסת שלפיה חבר הכנסת פרש מסיעתו. לפי התיקון, חבר הכנסת שהוגדר כפורש וסיעתו יהיו רשאים לערער לבית המשפט העליון (ולא המחוזי כקבוע היום). כמו כן נקצבו זמנים להליך: הערעור יוגש בתוך 14 ימים מיום ההחלטה, ופסק הדין יינתן בהקדם האפשרי ולא יאוחר מ-30 ימים מיום הגשת הערעור.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2216582)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2200650",
+      "billId": 2200650,
+      "name": "חוק לתיקון פקודת מס הכנסה (מס' 263), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1594,
+      "publicationDate": "2023-02-12T00:00:00",
+      "summary": "נקבע כי סעיף 141(א) לפקודת מס הכנסה (חובת דיווח של חלפני כספים למנהל על ביצוע פעולה בסכום של 50,000 ש\"ח ומעלה) יוסדר כהוראת קבע. בהתאם, עוגן סעיף 195ב(ב) לפקודת מס הכנסה (הטלת עיצום כספי על חלפני כספים שהפרו את חובת הדיווח) הקבוע גם כן כהוראת שעה והוסדר כהוראת קבע.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2200650)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2197987",
+      "billId": 2197987,
+      "name": "חוק הכנסת (תיקון מס' 51), התשפ\"ג-2022",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 941,
+      "publicationDate": "2022-12-19T00:00:00",
+      "summary": "תיקון מס' 51 לחוק הכנסת מבטל את האפשרות של ארבעה חברי כנסת להתפלג מסיעתם, אפשרות שנוספה לחוק בתיקון מס' 49 משנת התשפ\"א-2021. בהתאם, לצורך התפלגות לפי סעיף 59(1) לחוק הכנסת תידרש קבוצה של שני ח\"כים לפחות, המהווים לפחות שליש מחברי הסיעה.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2197987)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2225412",
+      "billId": 2225412,
+      "name": "חוק הכניסה לישראל (תיקון מס' 41), התשפ\"ה–2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1102,
+      "publicationDate": "2025-06-16T00:00:00",
+      "summary": "מוצע לקבוע כי במקרים שבהם יקבע שר הפנים, בהתבסס על חוות דעת של מנהל רשות האוכלוסין וההגירה, כי מסתנן תומך בממשל מדינתו, תקום חזקה כי לא נשקפת סכנה המונעת את החזרתו למדינתו. במקרה כאמור, שר הפנים ייתן לאותו אדם הזדמנות להשמיע את טענותיו לעניין זה. כמו כן, ניתן יהיה לסתור את החזקה בתוך 30 ימים מיום ההודעה על קביעה כאמור. אם לא נסתרה החזקה בתוך התקופה האמורה, יבוטל רישיון הישיבה שניתן לאותו אדם, והוא יורחק מישראל למדינתו, בהתאם להוראות סעיף 13 לחוק הכניסה לישראל. עוד מוצע לקבוע כי בכל מקרה בו מסתנן הורשע בעבירה שדינה שלוש שנות מאסר ומעלה שר הפנים יבטל את רישיון הישיבה שניתן לו וירחיקו מישראל לאחר שהמסתנן ריצה את עונשו, אם מצא כי שהייתו מסכנת את בטחון המדינה או את שלום הציבור במדינת ישראל.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2225412)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2215339",
+      "billId": 2215339,
+      "name": "חוק איסור התערבות גנטית (שיבוט אדם ושינוי גנטי בתאי רבייה) (תיקון מס' 5), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1721,
+      "publicationDate": "2024-03-27T00:00:00",
+      "summary": "תוקף החוק הוארך ב-4 שנים נוספות, זאת בעקבות המלצת הוועדה המייעצת (ועדת הלסינקי העליונה לניסויים בבני אדם), שעל בסיס המלצותיה החוק מוארך מדי מספר שנים. עוד נקבע להרחיב את האיסור לפי החוק על שיבוט או על שימוש בתאי רבייה (זרע וביצית) שעברו שינוי גנטי מכוון על מנת להוליד אדם, כך שיכלול גם איסור על שימוש בתאים שאינם תאי רבייה ולמעשה על כל סוגי התאים. בהתאמה, עודכן סעיף העבירה הפלילית על ביצוע פעולות בניגוד לחוק גם בתאים שאינם תאי רבייה.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2215339)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2197203",
+      "billId": 2197203,
+      "name": "הצעת חוק הדרכונים (תיקון - מתן דרכון לעולה), התשפ\"ג-2022",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2197203)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2196618",
+      "billId": 2196618,
+      "name": "הצעת חוק הביטוח הלאומי (תיקון - כפל קצבאות), התשפ\"ג-2022",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2196618)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198326",
+      "billId": 2198326,
+      "name": "הצעת חוק זכויות הסטודנט (תיקון - התאמות לאוכלוסייה הערבית - חגים), התשפ\"ג-2023",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1533,14 +462,48 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2206554)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198326)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2205349",
-      "billId": 2205349,
-      "name": "הצעת חוק זכות יוצרים (תיקון - תשלום תמלוגים), התשפ\"ג-2023",
+      "id": "bill-2198403",
+      "billId": 2198403,
+      "name": "הצעת חוק בתי המשפט (תיקון - קביעת הרכבים בבית המשפט העליון וקביעת דיון נוסף), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198403)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2227961",
+      "billId": 2227961,
+      "name": "חוק להגדלת היצע הדיור ברשויות מקומיות (תיקוני חקיקה), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1130,
+      "publicationDate": "2025-06-17T00:00:00",
+      "summary": "מוצע לקבוע כי בקביעת מספר התושבים לעניין קביעת מספר חברי המועצה, אישור שכר של עובדים המביא בחשבון את מספר התושבים ברשות המקומית, המשרות התקניות ברשות המקומית שנקבעות לפי מספר התושבים וסיווגן, ומספר סגני ראש הרשות ושכרם - יובאו בחשבון גם מספר התושבים שעתידים להתגורר ביחידות הדיור החדשות הנבנות ברשות המקומית כך שיחושב מספר התושבים כפי שהוא נקבע לאותו עניין בצירוף מכפלה של שני תושבים לכל יחידת דיור חדשה למגורים שטרם ניתנה לגביה תעודת גמר, ובלבד שיש לגביה היתר בנייה בתוקף ואישור תחילת עבודה. כן, מוצע לקבוע כי מניין התושבים יתעדכן רק אם התוספת במספר התושבים על פי הנוסחה המוצעת תעלה על חמישה אחוזים ממספר התושבים ברשות המקומית בעת החישוב ובתנאי שמספר יחידות הדיור החדשות ברשות הוא 1000 לפחות. לבסוף, מוצע לקבוע כי רשות רישוי מקומית תמסור לגזבר העירייה, לשר הפנים ולשר האוצר את מספר יחידות הדיור החדשות, בתחומה של הרשות המקומית במספר מועדים הקבועים בהצעה.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227961)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2200149",
+      "billId": 2200149,
+      "name": "הצעת חוק לתיקון פקודת תעריף המכס והפטורים (העלאת רף הפטור ממכס על חפצים ל-400 דולר), התשפ\"ג-2023",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1550,14 +513,31 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2205349)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2200149)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2203644",
-      "billId": 2203644,
-      "name": "הצעת חוק הגנת הצרכן (תיקון - ביטול עסקת מכר מרחוק למתן שירותי תיירות בישראל), התשפ\"ג-2023",
+      "id": "bill-2218862",
+      "billId": 2218862,
+      "name": "חוק הביטוח הלאומי (תיקון מס' 250), התשפ\"ה–2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1048,
+      "publicationDate": "2024-11-20T00:00:00",
+      "summary": "נקבע כי מי שאינו תושב ישראל וזכאי, מכוח עצמו או מכוח בן משפחתו, לתשלום גמלה לפי חוק הביטוח הלאומי בהיותו מחוץ לישראל, לא תשולם לו הגמלה אם הוא הורשע בעבירת טרור חמורה לפי חוק המאבק בטרור או בעבירה שבית המשפט קבע כי היא מעשה טרור לפי חוק המאבק בטרור או שהורשע בעבירת טרור ביטחונית בבית משפט צבאי. עוד נקבע כי כבר בתקופת המעצר עד תום ההליכים של מי שאינו תושב ישראל וזכאי לגמלה כאמור, תשלום הגמלה יעוכב אם העבירה המיוחסת לו בכתב האישום היא אחת מן העבירות האמורות. בין מועד ההרשעה  ועד שפסק הדין לא יהיה ניתן לערעור הגמלה תעוכב בידי המוסד לביטוח לאומי. \nלגבי אדם כאמור שנשפט בבית משפט צבאי, נקבעה רשימת עבירות שייכללו בהגדרה \"עבירת טרור ביטחונית\", כך שהרשעה בהן תביא לאי-תשלום הגמלה, ואולם מי שהגמלה נשללה ממנו או עוכבה בשל עבירת טרור בטחונית בבית המשפט הצבאי, יוכל לטעון בפני המוסד לביטוח לאומי כי עבירת הטרור הבטחונית שעבר לא נעברה בנסיבות של פגיעה בביטחון המדינה ובזיקה לטרור, אלא בנסיבות פליליות אחרות. אם המוסד לביטוח לאומי ישתכנע בכך על בסיס פסק הדין וכתב האישום, לא תחול ההוראה לעניין אי תשלום הגמלה. לשם החלטה מסוג זה, המוסד לביטוח לאומי יוכל לקבל מידע מהתובע המוסמך לדון בעבירה. \nכמו כן, מוצע כי לא תשולם גמלה למי שאינו תושב ישראל וזכאי לגמלה לפי חוק הביטוח הלאומי בהיותו מחוץ לישראל, אם הוא הוכרז כפעיל טרור לפי חוק המאבק בטרור, וכל עוד ההכרזה עומדת בתוקף. \nהחוק קובע הסדר לקבלת מידע באופן חודשי משירות בתי הסוהר על מעצרים עד תום ההליכים בעברות כאמור, וממשרד הביטחון על הכרזות על פעיל טרור שעומדות בתוקפן. החוק מאפשר למוסד לביטוח לאומי לקבל מידע מהמרשם הפלילי, כולל מידע שהתיישן, לצורך ביצוע ההוראות האמורות, ולשם ביצוע הוראות סעיף 326 לחוק הביטוח הלאומי שקבועות בו הוראות לעניין שלילת גמלאות בשל פשעים שונים. \nתחילתו של חוק זה תהיה ב1.1.2025 והוא יחול גם לעניין עבירות שנעברו לפני תחילתו, ככל שההרשעות לגביהן מופיעות במרשם הפלילי, או שנמשך מעצר עד תום ההליכים לגביהן, וכן על הכרזות על פעילי טרור לפני יום התחילה שעודן בתוקף. ואולם, אי העיכוב או אי התשלום יחולו רק לגבי גמלאות המגיעות בעד יום התחילה ואילך.  המוסד לביטוח לאומי יידרש לדווח לוועדת העבודה והרווחה אחת לשנה במשך חמש שנים על הגמלאות שלא שולמו או עוכבו, בנוסף לדיווח נוסף בתום שישה חודשים מתחילתו של חוק זה.\nנוסף על כך, חוק זה מאריך עד סוף שנת 2026 את הוראת סעיף 406(ה) לחוק הביטוח הלאומי שלפיה מענקים שניתנים לפי הסכמים מכוח סעיף 9, בשל מלחמת חרבות ברזל, לא ייחשבו כהכנסה בידי מקבליהם. \n",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2218862)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2241731",
+      "billId": 2241731,
+      "name": "הצעת חוק הבטחת חיים בכבוד לאזרחים ותיקים (תיקוני חקיקה), התשפ\"ו-2026",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1567,14 +547,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2203644)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2241731)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202986",
-      "billId": 2202986,
-      "name": "הצעת חוק ביטול המינהל האזרחי, התשפ\"ג-2023",
+      "id": "bill-2221104",
+      "billId": 2221104,
+      "name": "הצעת חוק מעמד המשרת בשירות צבאי, התשפ\"ה-2024",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1584,14 +564,31 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202986)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2221104)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202985",
-      "billId": 2202985,
-      "name": "הצעת חוק הפרטת גלי צה\"ל, התשפ\"ג-2023",
+      "id": "bill-2214239",
+      "billId": 2214239,
+      "name": "הצעת חוק משפחות חיילים שנספו במערכה (תגמולים ושיקום) (תיקון - הסדרת הזכויות של יתומים בוגרים), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2214239)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2236458",
+      "billId": 2236458,
+      "name": "הצעת חוק קרן קיימת לישראל (תיקון - מעבר לחברה ממשלתית), התשפ\"ו-2025",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1601,14 +598,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202985)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2236458)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202984",
-      "billId": 2202984,
-      "name": "הצעת חוק לתיקון פקודת סדרי השלטון והמשפט (חקיקה באמצעות צו), התשפ\"ג-2023",
+      "id": "bill-2230303",
+      "billId": 2230303,
+      "name": "הצעת חוק ציון שירות צבאי או שירות לאומי בהשכלה הגבוהה ובשירות המדינה (תיקוני חקיקה), התשפ\"ה-2025",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1618,14 +615,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202984)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2230303)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202983",
-      "billId": 2202983,
-      "name": "הצעת חוק היטלי סחר ואמצעי הגנה (תיקון - אי פתיחת חקירה בשל יבוא בהיצף בשוק מונופוליסטי או ריכוזי), התשפ\"ג-2023",
+      "id": "bill-2213797",
+      "billId": 2213797,
+      "name": "הצעת חוק הביטוח הלאומי (תיקון - שיפוי המעסיק על הפרשות פנסיוניות בעד עובדו המשרת במילואים בנסיבות חירום) (הוראת שעה - חרבות ברזל), התשפ\"ד- 2024",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1635,14 +632,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202983)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213797)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202982",
-      "billId": 2202982,
-      "name": "הצעת חוק מועצת הצמחים (ייצור ושיווק) (תיקון - ביטול מועצת הצמחים), התשפ\"ג-2023",
+      "id": "bill-2213836",
+      "billId": 2213836,
+      "name": "הצעת חוק דחיית מועדים (הוראת שעה - חרבות ברזל) (חוזה, פסק דין או תשלום לרשות) (תיקון - דחיית תשלום משכנתה למשרת מילואים), התשפ\"ד-2024",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1652,14 +649,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202982)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213836)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202977",
-      "billId": 2202977,
-      "name": "הצעת חוק התחרות הכלכלית (תיקון - ביטול הפטור לענף החקלאות), התשפ\"ג-2023",
+      "id": "bill-2211709",
+      "billId": 2211709,
+      "name": "הצעת חוק-יסוד: ישראל - מדינת הלאום של העם היהודי (תיקון - הוספת ערך השוויון ברוח עקרונות הכרזת העצמאות)",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1669,14 +666,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202977)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2211709)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202974",
-      "billId": 2202974,
-      "name": "הצעת חוק החלת ריבונות על מעלה אדומים, התשפ\"ג-2023",
+      "id": "bill-2213756",
+      "billId": 2213756,
+      "name": "הצעת חוק לתיקון פקודת מס הכנסה (הוראת שעה - חרבות ברזל) (נקודות זיכוי בעד בן זוג במילואים), התשפ\"ד-2024",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1686,14 +683,14 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202974)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213756)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     },
     {
-      "id": "bill-2202972",
-      "billId": 2202972,
-      "name": "הצעת חוק איסור קבלת תרומות ממדינות אויב או מדינות תומכות טרור, התשפ\"ג-2023",
+      "id": "bill-2213796",
+      "billId": 2213796,
+      "name": "הצעת חוק הביטוח הלאומי (תיקון - תגמולים למשרתים במילואים) (הוראת שעה - חרבות ברזל), התשפ\"ד-2024",
       "knesset": 25,
       "type": "פרטית",
       "statusId": 177,
@@ -1703,8 +700,1011 @@
       "source": {
         "provider": "Knesset OData v4",
         "entity": "KNS_Bill",
-        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202972)",
-        "fetchedAt": "2026-09-02T19:28:35.869Z"
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2213796)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2212280",
+      "billId": 2212280,
+      "name": "הצעת חוק סיוע לסטודנטים המשרתים במילואים (הוראת שעה - חרבות ברזל), התשפ\"ד-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2212280)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2208148",
+      "billId": 2208148,
+      "name": "הצעת חוק הקמת חדרי מיון קדמיים, התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 124,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2208148)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2200755",
+      "billId": 2200755,
+      "name": "חוק תאגידי מים וביוב (תיקון מס' 15), התשפ\"ג–2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 954,
+      "publicationDate": "2023-06-21T00:00:00",
+      "summary": "חוק תאגידי מים וביוב (תיקון מס' 15) (להלן – התיקון) כולל כמה תיקונים לחוק תאגידי מים וביוב, התשס\"א–2001 (להלן – החוק). התיקון דוחה את המועד המחייב להקמת תאגידי מים וביוב אזוריים ל-1 בינואר 2025. בהתאם לכך, התיקון דוחה גם את המועד המחייב לעניין חובת התיאגוד, כלומר לעניין סמכות מועצת רשות המים להורות לרשות מקומית להצטרף לתאגיד מים וביוב או להקים תאגיד כאמור, כך שיחול ב-1 במאי 2024. הוראה כאמור טעונה התייעצות עם מנהל מינהל שלטון מקומי במשרד הפנים.\nעוד נקבע כי סכום העיצום הכספי בשל הפרת הוראת מועצת רשות המים כאמור יוגדל, ויוטל באופן מדורג, בהתאם לאשכול החברתי-כלכלי אליו משויכת הרשות המקומית. עם זאת, מועצת רשות המים לא תורה לרשות מקומית להצטרף לתאגיד מים וביוב ולא תטיל עליה עיצום כספי בשל אי-קיום ההוראה, אם שוכנעה כי הרשות המקומית עשתה כל שביכולתה כדי להצטרף לתאגיד מים וביוב קיים, ובשל נסיבות שאינן בשליטת הרשות המקומית וכל עוד מתקיימות אותן נסיבות, הדבר אינו אפשרי.\nבנוסף, התיקון מבטל את המגבלה הקיימת בחוק, שלפיה מספר תאגידי מים וביוב אזוריים לא יעלה על 30, כלומר מספר התאגידים האזוריים ייקבע בהחלטת מועצת רשות המים ללא מגבלה מספרית בחוק. כמו כן, הסמכות לבדיקת מינויים של דירקטורים ומנכ\"לים בתאגידי מים וביוב תעבור מהוועדה לבדיקת מינויים המייעצת לרשות החברות הממשלתיות, לידי הוועדה למינוי דירקטורים חיצוניים ברשות המים. הוועדה האמורה תדון ותחליט בעניינו של מועמד בתקופות המפורטות בחוק, שיימנו מיום שהוגשו לה כל המסמכים והמידע שדרשה לשם קבלת החלטה. בהמשך לכך, התיקון קובע הוראת שעה ולפיה אם הוועדה האמורה לא קיבלה החלטה בעניינו של מועמד לכהונת דירקטור בתוך התקופות הקצובות כאמור, מועצת הרשות המקומית תוכל למנות את המועמד לדירקטור שיכהן עד להחלטת הוועדה בעניינו, בכפוף להעברת מסמכים על ידי הרשות המקומית שמבקשת למנותו ולבדיקת היועץ המשפטי של התאגיד בדבר התקיימות תנאי הכשירות למינויו.\nעוד נקבע כי ראש רשות מקומית או חבר רשות מקומית, המבקשים להתמנות כדירקטורים בתאגיד מים וביוב, לא יידרשו לעמוד בתנאי הכשירות למינוי לעניין ניסיון והשכלה שכן מדובר בנבחרי ציבור. עם זאת, הוראה זו לא תחול לגבי חבר מועצה המועמד לכהן כיושב ראש דירקטוריון.  \nנושא נוסף הנכלל בתיקון נוגע לחלוקת דיבידנדים של תאגידי המים והביוב. בעניין זה נקבע כי הממונה על התאגידים ברשות המים יהיה רשאי לאשר חלוקת דיבידנד לרשות מקומית גם אם תאגיד מים וביוב שבבעלותה לא ביצע שלב משלבי ההקמה של תאגיד אזורי. כמו כן, התיקון מחדש את הוראות השעה שהיו בתוקף בעבר לעניין פטור ממס דיבידנדים שמחלקים תאגידי המים והביוב וזאת עד סוף שנת 2023, וכן לעניין פטור ממס חברות לגבי הכנסות של התאגידים עד סוף שנת 2022.\n",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2200755)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2204651",
+      "billId": 2204651,
+      "name": "הצעת חוק הרבנות הראשית לישראל (תיקון - הרכב האסיפה הבוחרת), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2204651)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2200095",
+      "billId": 2200095,
+      "name": "הצעת חוק לתיקון פקודת העדה הדתית (המרה) (גיור על ידי רב עיר), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2200095)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2196942",
+      "billId": 2196942,
+      "name": "חוק לביטול אזרחותו או תושבותו של פעיל טרור שמקבל תגמול עבור ביצוע מעשה הטרור (תיקוני חקיקה), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 946,
+      "publicationDate": "2023-02-19T00:00:00",
+      "summary": "נקבע כי אזרח או תושב ישראלי שהורשע בביצוע עבירה שהיא הפרת אמונים למדינת ישראל, נגזר עליו מאסר בפועל בגינה, והוכח כי הרשות הפלסטינית מתגמלת אותו על כך, ניתן יהיה לבטל את אזרחותו או את רישיונו לישיבת הקבע לפי העניין, ולהרחיקו לשטחי הרשות הפלסטינית או לרצועת עזה. רישיון ישיבת קבע יבוטל על ידי שר הפנים, לאחר היוועצות בוועדה מייעצת ובהסכמת שר המשפטים, וביטול אזרחות יהיה על ידי בית המשפט, לבקשת שר הפנים, לאחר היוועצות בוועדה מייעצת ובהסכמת שר המשפטים. החוק תוחם את לוח הזמנים להליך ביטול התושבות או האזרחות וקובע חזקה לפיה אדם שקיבל כספים כאמור,  זכאי למעמד ברשות הפלסטינית. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2196942)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2199385",
+      "billId": 2199385,
+      "name": "הצעת חוק לביטול אזרחותו או תושבותו של פעיל טרור שמקבל תגמול עבור ביצוע מעשה הטרור (תיקוני חקיקה), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2199385)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2240450",
+      "billId": 2240450,
+      "name": "הצעת חוק שמירת הסביבה החופית (תיקון - איסור הכנסת מוצרים חד-פעמיים לתחום הסביבה החופית), התשפ\"ו-2026",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 104,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2240450)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198801",
+      "billId": 2198801,
+      "name": "הצעת חוק הביטוח הלאומי (תיקון - השוואת קצבת אזרח ותיק וקצבת נכות לשכר מינימום), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 150,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198801)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2200327",
+      "billId": 2200327,
+      "name": "הצעת חוק האקלים, התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2200327)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198838",
+      "billId": 2198838,
+      "name": "הצעת חוק דמי מחלה (היעדרות בשל מחלת ילד) (תיקון - היעדרות בשל אשפוז פג), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198838)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2201190",
+      "billId": 2201190,
+      "name": "הצעת חוק לתיקון פקודת התעבורה (הגבלת דמי חניה במוסד רפואי), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2201190)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2207472",
+      "billId": 2207472,
+      "name": "חוק-יסוד: השפיטה (תיקון מס' 3) ",
+      "knesset": 25,
+      "type": "ועדה",
+      "statusId": 118,
+      "number": 968,
+      "publicationDate": "2023-07-26T00:00:00",
+      "summary": "נקבע בחוק-יסוד: השפיטה כי רשות שיפוטית לא תדון בעניין סבירות ההחלטה של הממשלה במליאתה, של ראש הממשלה או של שר אחר ולא תיתן צו בעניין סבירות ההחלטה.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207472)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2231849",
+      "billId": 2231849,
+      "name": "הצעת חוק הרב יהודה עמיטל והרב אהרון ליכטנשטיין (ציון זכרם ופועלם), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 106,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2231849)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2201202",
+      "billId": 2201202,
+      "name": "חוק בתי המשפט (תיקון מס' 105), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "ועדה",
+      "statusId": 118,
+      "number": 947,
+      "publicationDate": "2025-04-01T00:00:00",
+      "summary": "תיקון חוק משלים לחוק-יסוד: השפיטה (תיקון מס' 4), התשפ\"ה–2025. בחוק נקבע כי ככלל, לא ימונה שופט שטרם מלאו לו 55 שנים לבית המשפט העליון, אלא אם הוועדה לבחירת שופטים בחרה בו על דעת כל חבריה. בנוסף, נקבע כי שני שלישים לפחות מהשופטים בבית המשפט העליון יהיו שופטים שכיהנו בבית המשפט המחוזי, בשל החשש שימונו לבית המשפט העליון מספר רב של שופטים שאין להם ניסיון בתחומים מגוונים הרלוונטיים לעיסוקם. זאת ועוד, בשל העובדה שנציגי הציבור וחברי הכנסת החברים בוועדה, נבחרים על ידי הקואליציה והאופוזיציה בכנסת, נקבעו בחוק הוראות משלימות להסדרת המצבים בהם שינויים קואליציוניים יובילו לבחירה חדשה של חברי הוועדה. כמו כן, נקבע כי הגמול שיקבלו נציגי הציבור המשמשים כחברים בוועדה לבחירת שופטים, ייקבע בתקנות של שר המשפטים באישור ועדת החוקה, חוק ומשפט.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2201202)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2211055",
+      "billId": 2211055,
+      "name": "חוק התקשורת (בזק ושידורים) (תיקון מס' 81), התשפ\"ה–2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1064,
+      "publicationDate": "2025-04-02T00:00:00",
+      "summary": "התיקון קובע כי ספק שירות טלפוניה רשאי להעביר למוקד חירום לעזרה ראשונה נפשית או למוקד לסיוע לנפגעות ונפגעי תקיפה מינית, לבקשת המוקד האמור, את שלוש הספרות האחרונות של מספרי הטלפון החסויים שמהם מבוצעות שיחות לאותו מוקד. מוקדי החירום שיהיו רשאים לקבל את המידע האמור הם מוקדי החירום שנקבעו בתקנות שהתקין שר התקשורת, בהסכמת שר הרווחה והביטחון החברתי. עוד נקבע כי המידע שנמסר כאמור יאובטח לפי חוק הגנת הפרטיות, התשמ\"א-1981, וישמש את מוקד החירום רק לצורך פנייה למשטרת ישראל במקרה של חשש לשלום הפונה למוקד. לאחר תום הצורך במידע האמור, ולא יאוחר מ-24 שעות לאחר קבלת המידע, המידע יימחק על ידי מי שקיבל אותו. בנוסף, התיקון קובע כי רשימת מוקדי החירום כאמור, וכל שינוי בה, יפורסמו באתר האינטרנט של משרד התקשורת.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2211055)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2239100",
+      "billId": 2239100,
+      "name": "הצעת חוק סדר הדין הפלילי (סמכויות אכיפה - חיפוש בגוף ונטילת אמצעי זיהוי) (תיקון - הגדרת חיפוש בעירום מלא כחיפוש פנימי), התשפ\"ו-2026",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2239100)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2201089",
+      "billId": 2201089,
+      "name": "חוק סדר הדין הפלילי (סמכויות אכיפה – חיפוש בגוף ונטילת אמצעי זיהוי) (תיקון מס' 8), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1598,
+      "publicationDate": "2023-04-02T00:00:00",
+      "summary": "חוק סדר הדין הפלילי (סמכויות אכיפה – חיפוש בגוף ונטילת אמצעי זיהוי) (תיקון מס' 8), התשפ\"ג-2023, נדון בקריאה השנייה והשלישית ביום ו' בניסן התשפ\"ג (28 במרץ 2023).\n\nהחוק מעגן הסדרים שנועדו ליישם הסכמים שנחתמו במסגרת המשא ומתן בין ישראל לבין ארצות הברית על הצטרפות ישראל לתוכנית הפטור מוויזה: ההסכם להגברת שיתוף הפעולה במאבק בפשיעה חמורה וטרור (הסכם PCSC), שנחתם בין ממשלת ישראל וממשלת ארצות הברית, ו המזכר בדבר שיתוף פעולה בנושא חיזוק ושמירה על ביטחון הגבולות (מזכר ה־ EBSA) שנחתם בין המשרד לביטחון הפנים לבין המשרד לביטחון המולדת בארצות הברית. זאת, באופן שיאפשר לרשויות אכיפת החוק ורשויות העוסקות במאבק בטרור בארצות הברית גישה למאגר טביעות האצבע של משטרת ישראל. \n\nהחוק קובע את סמכותה של המשטרה למסור את המידע לפי ההסכם והמזכר. בהצעה מעוגן ההליך, לפיו הגופים המוכרים לפי ההסכם או המזכר יוכלו להזין למערכת מחשב ייעודית נתוני זיהוי שהופקו מטביעות אצבעות, לשם השוואתם לנתוני זיהוי המצויים במאגר משטרת ישראל, ובמקרה של התאמה, משטרת ישראל תוכל להעביר להן פרטי זיהוי, את טביעת האצבע עצמה וכן מידע מהמרשם הפלילי.\n\nהזנת נתונים לשם השוואה, תיעשה למטרות מניעה, גילוי או חקירה של פשיעה חמורה לרבות טרור; כאשר ישנו חשד כלפי אדם מסוים, מניעה גילוי או חקירה של מעשה המהווה עבירה שבשלה אדם אינו זכאי להיכנס לארצות הברית או להגר אליה או מועמד להרחקה ממנה; לשם הקלת הליך הבירור לגבי אדם המבקש להיכנס לארצות הברית או לקבל זכויות בקשר להגירה. \n",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2201089)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2230761",
+      "billId": 2230761,
+      "name": "הצעת חוק העונשין (תיקון - פרשנות מקלה בפלילים), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 150,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2230761)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2225108",
+      "billId": 2225108,
+      "name": "הצעת חוק-יסוד: השפיטה (תיקון - רשות ערעור למדינה על זיכוי אדם בפלילים)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2225108)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2236314",
+      "billId": 2236314,
+      "name": "הצעת חוק הממשלה (תיקון - ועדת שרים לענייני ביטחון לאומי), התשפ״ו-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2236314)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2235091",
+      "billId": 2235091,
+      "name": "הצעת חוק-יסוד: הממשלה (תיקון - התניית חברות בוועדת השרים לענייני ביטחון לאומי בשירות צבאי)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2235091)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2205253",
+      "billId": 2205253,
+      "name": "חוק התקשורת (בזק ושידורים) (תיקון מס' 82 – הוראת שעה), התשפ\"ה–2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1104,
+      "publicationDate": "2025-06-16T00:00:00",
+      "summary": "החוק קובע, בהוראת שעה, כי בכל שנה למשך 5 שנים יוקצה תקציב בסך 1.4 מיליון שקלים חדשים בחוקי התקציב השנתיים, לשם עידוד הפקת תוכניות בשפה הגאורגית. החוק חל לגבי תכנית בשפה הגיאורגית, שרוב יוצריה, רוב מבצעיה, רוב הצוות הטכני־הנדסי שנטל חלק בהפקתה ורוב צוות ההפקה הם תושבי ישראל שנולדו בגיאורגיה או שלפחות אחד מהוריהם נולד בגיאורגיה, ושתשודר בישראל בערוצים שלפחות מחצית מזמן השידור שלהם הוא בשפה הגאורגית, ובלבד שזמן השידורים הכולל של ערוצים אלו לא יפחת מ-12 שעות ביום במשך שישה ימים בשבוע. עוד קובע החוק כי המועצה לשידורי כבלים ולשידורי לווין תחלק את התקציב האמור בהתאם למבחני תמיכה שתקבע, וכי בחלוקת כספי התמיכה תבחן המועצה את התאמת ההפקה המקומית לאחת או יותר מהמטרות הקבועות בחוק, וביניהן  מתן אפשרות לבני הקהילה הגיאורגית לבטא את רחשי לב הקהילה, מסורותיהם ותרבותם; מתן מידע רלוונטי לבני הקהילה על מנת לסייע להם בהתמודדות עם הגופים השונים בישראל, ובכלל זה משרדי הממשלה; והצגת אורח החיים הישראלי, בכדי לסייע בקליטת בני הקהילה בישראל. בנוסף, המועצה תביא בחשבון בעת חלוקת כספי התמיכה את שעות השידור שבהן ישודרו ההפקות בערוצים האמורים. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2205253)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2199044",
+      "billId": 2199044,
+      "name": "הצעת חוק-יסוד: כבוד האדם וחירותו (תיקון - הזכות לשוויון)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2199044)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2196666",
+      "billId": 2196666,
+      "name": "הצעת חוק-יסוד: כבוד האדם וחירותו (תיקון - הזכות לשוויון)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2196666)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2196342",
+      "billId": 2196342,
+      "name": "הצעת חוק-יסוד: כבוד האדם וחירותו (תיקון - הזכות לשוויון)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2196342)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2223039",
+      "billId": 2223039,
+      "name": "הצעת חוק לביטול הפליה ברכישת מקרקעין ביהודה והשומרון, התשפ\"ה-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2223039)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2220905",
+      "billId": 2220905,
+      "name": "הצעת חוק העונשין (תיקון - איסור הנפת דגל של מדינת אויב או של הרשות הפלסטינית בגופים המתוקצבים או הנתמכים על ידי המדינה), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2220905)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2226269",
+      "billId": 2226269,
+      "name": "הצעת חוק הקמת שדה תעופה בנבטים, התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2226269)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2224160",
+      "billId": 2224160,
+      "name": "הצעת חוק עבודת הנשים (תיקון - תגמול לעובדת עצמאית שבן זוגה משרת במילואים), התשפ\"ה-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2224160)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2212237",
+      "billId": 2212237,
+      "name": "הצעת חוק-יסוד: הממשלה (תיקון - חובת מינוי ממלא מקום ראש הממשלה)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2212237)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2207111",
+      "billId": 2207111,
+      "name": "הצעת חוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים) (תיקון - מעצר עד תום ההליכים בגין עבירה של סחיטה באיומים), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2207111)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2205642",
+      "billId": 2205642,
+      "name": "הצעת חוק שירותי אבטחה, התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2205642)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2205614",
+      "billId": 2205614,
+      "name": "הצעת חוק לתיקון פקודת העיריות (ועדת מכרזים), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2205614)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2202387",
+      "billId": 2202387,
+      "name": "הצעת חוק מס ערך מוסף (תיקון - תשלום המס במתן שירותי כוח אדם ועבודות בנייה), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2202387)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2199807",
+      "billId": 2199807,
+      "name": "הצעת חוק איסור הלבנת הון (תיקון - מתן סמכות פיקוח לרשות לאיסור הלבנת הון ומימון טרור על נותני שירותים פיננסיים), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2199807)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2197296",
+      "billId": 2197296,
+      "name": "הצעת חוק הביטוח הלאומי (תיקון מס' 255) (תשלום גמלה לשמירת היריון), התשפ\"ה-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 113,
+      "number": 1083,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2197296)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2232351",
+      "billId": 2232351,
+      "name": "הצעת חוק התקשורת (בזק ושידורים) (תיקון - תיעוד מכירת כרטיסי SIM אנונימיים), התשפ\"ו-2026",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2232351)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2231137",
+      "billId": 2231137,
+      "name": "חוק איסור צריכת זנות (הוראת שעה ותיקון חקיקה) (תיקון), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1860,
+      "publicationDate": "2025-07-01T00:00:00",
+      "summary": "החוק האריך בחמש שנים נוספות – עד ליום 10.07.2030 את חוק איסור צריכת זנות (הוראת שעה ותיקון חקיקה), התשע\"ט–2019, שנחקק כהוראת שעה לתקופה של חמש שנים והיה אמור לפקוע ב-10 ביולי 2025. על פי ההסדר מוטל איסור פלילי על צריכת זנות ועל הימצאות במקום המשמש, באופן חלקי או מלא, למעשה זנות במטרה לצרוך זנות. לצד האיסור הפלילי נקבע שברירת המחדל לאכיפת העבירה היא כעבירה מינהלית, באמצעות קנס מינהלי קצוב ואמצעי חלופי לקנס – סדנה פסיכודינמית בנושא נזקי צריכת זנות. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2231137)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2199030",
+      "billId": 2199030,
+      "name": "הצעת חוק משק החשמל (תיקון - תעריף מופחת לבתי חולים בפריפריה), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2199030)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2203203",
+      "billId": 2203203,
+      "name": "הצעת חוק משק החשמל (תיקון - תעריף מופחת לבתי חולים בפריפריה), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2203203)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2201424",
+      "billId": 2201424,
+      "name": "חוק־יסוד: הממשלה (תיקון מס' 12)",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 952,
+      "publicationDate": "2023-03-27T00:00:00",
+      "summary": "בחוק נקבע שנבצרות זמנית של ראש הממשלה למלא את תפקידו תהיה בשל אי מסוגלות פיזית או נפשית בלבד ותיקבע על ידי ראש הממשלה בהודעה לממשלה וליושב ראש הכנסת ובאישור ועדת הכנסת ברוב של 2/3 מחבריה. בנוסף, גם הממשלה תהיה רשאית להחליט ברוב של 3/4 מחבריה כי נבצר מראש הממשלה זמנית למלא את תפקידו בשל אי מסוגלות פיזית או נפשית; במקרה מעין זה הממשלה תכונס על ידי ראש הממשלה לבקשת 3/5 מחברי הממשלה ועל ראש הממשלה יהיה לכנס את הממשלה בתוך שלושה ימים ממועד הגשת הבקשה או במועד מאוחר יותר אם התבקש לכך בבקשה. אם ישיבת הממשלה לא כונסה בתוך שלושה ימים יכנס מזכיר הממשלה את הממשלה באופן מיידי וממלא מקום ראש הממשלה ינהל את הישיבה. החלטת הממשלה במקרה זה תעמוד בתוקפה שלושה ימים ותובא לאישור ועדת הכנסת ברוב של 2/3 מחבריה, ואם החלטת הממשלה ניתנה מטעמי בריאות, תהיה החלטת ועדת הכנסת גם על יסוד חוות דעת רפואית וועדת הכנסת תהיה רשאית לקבוע שהנבצרות תמשך לא יותר משבעה ימים מיום החלטת הממשלה; כן נקבע שאם ראש הממשלה לא יגיש חוות דעת רפואית בהתאם לכללים שקבעה ועדת הכנסת יראו אותו כאילו הודיע על נבצרותו. הארכת תקופת הנבצרות במקרה שוועדת הכנסת אישרה את החלטת הממשלה או במקרה שראש הממשלה לא הגיש  חוות דעת רפואית טעונה החלטה של הכנסת, לפי הצעת ועדת הכנסת, שהתקבלה ברוב של שמונים חברי הכנסת לתקופה שלא תימשך יותר מ-21 ימים בכל פעם, ובלבד שסך התקופות לא יעלה על 100 ימים כקבוע בסעיף 16(ב) לחוק-יסוד: הממשלה. עוד נקבע שסיום נבצרותו הזמנית של ראש הממשלה, אם זו נקבעה על ידי הממשלה ואושרה על ידי ועדת הכנסת וכן הארכת תקופת הנבצרות, תיעשה בהחלטה של ועדת הכנסת ואם נקבעה הנבצרות מטעמי בריאות - על יסוד חוות דעת רפואית. לבסוף, נקבע כי הוראות בדבר כינוס הכנסת או הוועדות בזמן פגרה לא יחולו לעניין זה. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2201424)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2195963",
+      "billId": 2195963,
+      "name": "הצעת חוק השכירות והשאילה (תיקון - הגבלה על העלאת דמי השכירות), התשפ\"ג-2022",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2195963)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2216953",
+      "billId": 2216953,
+      "name": "הצעת חוק מעמדן של ההסתדרות הציונית העולמית ושל הסוכנות היהודית לארץ ישראל (תיקון - הסדרת מעמדה של החטיבה להתיישבות בקידום התיישבות כפרית ובעיירות פיתוח), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2216953)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2228260",
+      "billId": 2228260,
+      "name": "הצעת חוק לתיקון מונחים בחקיקה (יהודה והשומרון), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2228260)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2195760",
+      "billId": 2195760,
+      "name": "הצעת חוק איסור הלבנת הון (תיקון - איסור גביית דמי שמירה בלא רישיון), התשפ\"ג-2022",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 108,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2195760)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2227422",
+      "billId": 2227422,
+      "name": "הצעת חוק לתיקון פקודת מס הכנסה (נקודת זיכוי בעד שירות מילואים), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2227422)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2232225",
+      "billId": 2232225,
+      "name": "הצעת חוק דחיית מועדים (תשלומים של בעל עסק המשרת בשירות מילואים פעיל), התשפ\"ה-2025",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2232225)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2220907",
+      "billId": 2220907,
+      "name": "הצעת חוק קליטת חיילים משוחררים (תיקון - זכאות משרתי צבא ההגנה לישראל מקרן \"ממדים ללימודים\"), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2220907)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198804",
+      "billId": 2198804,
+      "name": "הצעת חוק קליטת חיילים משוחררים (תיקון - מימון מלא לתוכנית \"ממדים ללימודים\"), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198804)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198650",
+      "billId": 2198650,
+      "name": "הצעת חוק קליטת חיילים משוחררים (תיקון - מימון שכר לימוד מלא ללוחמים), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198650)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2198323",
+      "billId": 2198323,
+      "name": "הצעת חוק קליטת חיילים משוחררים (תיקון - מימון שכר לימוד מלא ללוחמים), התשפ\"ג-2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 122,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2198323)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2195688",
+      "billId": 2195688,
+      "name": "חוק קליטת חיילים משוחררים (תיקון מס' 25), התשפ\"ד–2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 984,
+      "publicationDate": "2023-12-21T00:00:00",
+      "summary": "נקבע כי יינתן מימון מלא של שכר לימוד שנתי לחיילים משוחררים זכאים (חיילים ששירתו כלוחמים, חיילים בודדים, עולים חדשים, חיילים בני האוכלוסייה הערבית, לרבות הדרוזית או הצ'רקסית, וחיילים שקיבלו תשלומי משפחה בשל מצבם הכלכלי של הוריהם), זאת במקום מימון בשיעור 75%. השתתפות במימון שכר הלימוד תתבצע באופן מדורג, כך שבכל שנת לימודים יקבל החייל המשוחרר הזכאי 85% משכר הלימוד השנתי, או אם שכר הלימוד ששילם בפועל קטן משכר הלימוד השנתי – את שכר הלימוד ששילם בפועל, ובשנה האחרונה יקבל את היתרה השווה להשלמת שכר הלימוד לשלוש או ארבע שנות לימוד, לפי העניין. עוד נקבעה הארכה לפרק הזמן למימוש הזכאות לחמש שנים לאחר תום השנה שבה החייל השתחרר משירות סדיר, ולעניין חייל ששירת שירות נוסף – לא תובא תקופת השירות הנוסף במניין חמש השנים לזכאות, ובלבד שהחל את לימודיו בתוך שבע שנים מתום השנה שבה השתחרר. בנוסף, נקבע כי הוראות החוק יחולו על חיילים משוחררים זכאים שביום תחילת החוק טרם סיימו את שנות הלימוד המזכות במימון לפי החוק, כך שיתרת ההשתתפות במימון תינתן בשנת הלימודים האחרונה. ",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2195688)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2156240",
+      "billId": 2156240,
+      "name": "חוק הגנת הצרכן (תיקון מס' 65), התשפ\"ג–2023",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 922,
+      "publicationDate": "2023-07-24T00:00:00",
+      "summary": "החוק מחייב עוסק לסמן באופן בולט את ארץ הייצור של תוצרת חקלאית שאינה ארוזה בעת הצגתה למכירה או תוצרת חקלאית הנארזת במקום בו היא נמכרת או משווקת לצרכן, בצמוד לתוצרת החקלאית כאמור. חובת הסימון תחול על פירות וירקות טריים, מוצרי חלב ובשר טרי (עופות, בשר ודגים), למעט בשר טרי כאמור המשווק באופן מקוון. כמו כן, בחוק זה נקבע כי שר הכלכלה והתעשייה, באישור ועדת הכלכלה של הכנסת, יהיה רשאי לקבוע בתקנות כי חובת סימון כאמור לא תחול על שיווק באופן מקוון על סוגי תוצרת חקלאית כפי שיקבע. תחילתו של חוק זה חמישה חודשים מיום פרסומו, ולעניין תוצרת חקלאית המשווקת באופן מקוון – שבעה חודשים מיום פרסומו.\n",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2156240)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2224051",
+      "billId": 2224051,
+      "name": "הצעת חוק הקמת יישוב עירוני חדש לאוכלוסייה הדרוזית, התשפ\"ה-2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2224051)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2237848",
+      "billId": 2237848,
+      "name": "הצעת חוק הרשתות החברתיות והגנה על קטינים, התשפ\"ו-2026",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 177,
+      "number": null,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2237848)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2228652",
+      "billId": 2228652,
+      "name": "הצעת חוק השיפוט הצבאי (תיקון מס' 82) (הארכת משך תחולת החוק לגבי עבירות מין), התשפ\"ה-2025 ",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 113,
+      "number": 1837,
+      "publicationDate": null,
+      "summary": null,
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2228652)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2196182",
+      "billId": 2196182,
+      "name": "חוק התכנון והבנייה (תיקון מס' 157), התשפ\"ה–2024",
+      "knesset": 25,
+      "type": "פרטית",
+      "statusId": 118,
+      "number": 1057,
+      "publicationDate": "2024-11-07T00:00:00",
+      "summary": "נקבע בחוק מנגנון מזורז לקביעת שומת השבחה כאשר ישנה מחלוקת על גובהו של היטל השבחה בסכומים של עד 90,000 ש\"ח.\n במקרה כזה, יוכל החייב להגיש לוועדה בקשה לבחינה מחודשת של השומה בצירוף שומה שלו. שמאי מטעם הועדה המקומית יבחן את הפניה והוא רשאי להפחית את ההיטל ולקבוע שומה מוסכמת באישור החייב.\nההחלטה תועבר לעיונו של השמאי הממשלתי הראשי שרשאי שלא לאשרה. אם לא הודיע השמאי הממשלתי על החלטתו בתקופה האמורה בהצעת החוק יראו את השומה המתוקנת מוסכמת.\nבמידה וההליך לא עבר במנגנון מזורז ניתן יהיה לפנות למנגנוגים הקבועים כיום בחוק של ערר או שמאי מכריע.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2196182)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
+      }
+    },
+    {
+      "id": "bill-2216209",
+      "billId": 2216209,
+      "name": "חוק לתיקון ולהארכת תוקפן של תקנות שעת חירום (חרבות ברזל) (הארכת מעצר לחשוד בעבירת ביטחון) (תיקון), התשפ\"ד-2024",
+      "knesset": 25,
+      "type": "ממשלתית",
+      "statusId": 118,
+      "number": 1728,
+      "publicationDate": "2024-03-19T00:00:00",
+      "summary": "החוק מאריך את תוקף תקנות שעת החירום, המאריכות את תקופות המעצרים המפורטות בחוק המעצרים בנוגע לעצור שחשוד בעבירת ביטחון בשל פעולות האיבה שהתרחשו בין יום ה-7 באוקטובר לבין ה-10 באוקטובר 2023, או מי שנעצר במסגרת פעולות המלחמה בעזה. ההארכה שנקבעה בחוק זה היא עד ליום ה-18 ביוני 2024.",
+      "source": {
+        "provider": "Knesset OData v4",
+        "entity": "KNS_Bill",
+        "recordUrl": "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_Bill(2216209)",
+        "fetchedAt": "2026-12-05T14:07:06.832Z"
       }
     }
   ]
